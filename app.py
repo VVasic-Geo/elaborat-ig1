@@ -43,9 +43,13 @@ st.markdown(
         background-color: #FFFFFF !important;
         border-right: 1px solid var(--ig-border) !important;
     }
-    code {
-        color: #F8F9FB !important;
+    code,
+    section[data-testid="stSidebar"] code,
+    [data-testid="stSidebarCode"] {
+        color: #FFFFFF !important;
         background-color: #1B365D !important;
+        padding: 0.12rem 0.4rem !important;
+        border-radius: 4px !important;
     }
     .cover-card {
         background: var(--ig-card);
