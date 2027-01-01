@@ -29,9 +29,23 @@ st.markdown(
         padding-bottom: 2.5rem;
         max-width: 1320px;
     }
+   .stApp,
+    [data-testid="stAppViewContainer"],
+    [data-testid="stHeader"] {
+        background-color: #F8F9FB !important;
+        color: #102A43 !important;
+    }
+    section[data-testid="stSidebar"],
+    section[data-testid="stSidebar"] * {
+        color: #102A43 !important;
+    }
     section[data-testid="stSidebar"] {
-        background-color: #FFFFFF;
-        border-right: 1px solid var(--ig-border);
+        background-color: #FFFFFF !important;
+        border-right: 1px solid var(--ig-border) !important;
+    }
+    code {
+        color: #F8F9FB !important;
+        background-color: #1B365D !important;
     }
     .cover-card {
         background: var(--ig-card);
